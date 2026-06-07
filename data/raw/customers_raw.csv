@@ -1,0 +1,27 @@
+customer_id,name,age,gender,city,country,email,phone,signup_date,loyalty_points,annual_spend
+C001,Alice Johnson,28,Female,New York,USA,alice@email.com,+1-555-0101,2022-03-15,1500,2500.00
+C002,Bob Smith,35,Male,London,UK,,+44-20-5550102,2021-07-22,800,1200.00
+C003,Carol White,22,Female,Toronto,Canada,carol@email.com,+1-416-5550103,2023-01-10,200,450.00
+C004,David Brown,45,Male,New York,USA,david@email.com,+1-555-0104,2020-11-05,3200,5800.00
+C005,Eve Davis,31,Female,Sydney,Australia,eve@email.com,+61-2-5550105,2022-08-18,950,1800.00
+C006,Frank Miller,29,Male,Berlin,Germany,frank@email.com,+49-30-5550106,2023-04-25,350,620.00
+C007,Grace Lee,27,Female,New York,USA,grace@email.com,+1-555-0107,2022-12-01,1100,2100.00
+C008,Henry Wilson,52,Male,London,UK,henry@email.com,+44-20-5550108,2019-06-14,4500,8200.00
+C009,Ivy Moore,33,Female,Toronto,Canada,ivy@email.com,+1-416-5550109,2021-09-30,700,1350.00
+C010,Jack Taylor,999,Male,New York,USA,jack@email.com,+1-555-0110,2023-02-20,180,380.00
+C011,Karen Anderson,38,Female,Sydney,Australia,karen@email.com,+61-2-5550111,2021-03-08,2100,3900.00
+C012,Liam Thomas,41,Male,Berlin,Germany,liam@email.com,+49-30-5550112,2020-07-19,1600,2800.00
+C013,Mia Jackson,26,Female,New York,USA,mia@email.com,+1-555-0113,2023-05-14,420,780.00
+C014,Noah White,30,Male,London,UK,noah@email.com,+44-20-5550114,2022-10-03,890,1650.00
+C015,Olivia Harris,29,Female,Toronto,Canada,olivia@email.com,,2022-06-27,1300,2400.00
+C016,Peter Clark,55,Male,New York,USA,peter@email.com,+1-555-0116,2018-12-11,6000,11500.00
+C017,Quinn Lewis,23,Female,Sydney,Australia,quinn@email.com,+61-2-5550117,2023-07-02,150,290.00
+C018,Rachel Walker,37,Female,Berlin,Germany,rachel@email.com,+49-30-5550118,2021-01-16,1900,3400.00
+C019,Sam Hall,44,Male,New York,USA,sam@email.com,+1-555-0119,2020-04-29,2700,4900.00
+C020,Tina Allen,32,Female,London,UK,tina@email.com,+44-20-5550120,2022-09-08,760,1420.00
+C001,Alice Johnson,28,Female,New York,USA,alice@email.com,+1-555-0101,2022-03-15,1500,2500.00
+C021,Uma Young,28,Female,Toronto,Canada,uma@email.com,+1-416-5550121,2023-03-19,310,570.00
+C022,Victor King,60,Male,New York,USA,victor@email.com,+1-555-0122,2017-08-23,7200,14000.00
+C023,Wendy Scott,25,Female,Sydney,Australia,wendy@email.com,+61-2-5550123,2023-06-11,230,430.00
+C024,Xander Green,34,Male,Berlin,Germany,xander@email.com,+49-30-5550124,2021-11-07,1200,2200.00
+C025,Yara Baker,29,Female,New York,USA,yara@email.com,+1-555-0125,2022-07-14,640,1180.00

@@ -1,0 +1,60 @@
+
+╔══════════════════════════════════════════════════════════╗
+║       DATA CLEANING & VISUALIZATION — SUMMARY REPORT    ║
+╚══════════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SALES DATASET SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total Orders          : 40
+Date Range            : 2024-01-05 → 2024-04-15
+Total Revenue         : $16,114.41
+Average Order Value   : $402.86
+Top Country           : Usa
+Top Product           : Tv
+Top Category          : Electronics
+Avg Product Rating    : 4.28 / 5.0
+Most Used Payment     : Credit Card
+
+Revenue by Category:
+category
+Electronics    11054.58
+Furniture       5059.83
+
+Revenue by Country:
+country
+Usa          5939.77
+Uk           3784.89
+Canada       3119.92
+Australia    1899.89
+Germany      1369.94
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ CUSTOMER DATASET SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total Customers       : 25
+Avg Age               : 34.6 years
+Avg Loyalty Points    : 1,635
+Avg Annual Spend      : $3,032.80
+Top Spender Country   : USA
+
+Loyalty Tier Breakdown:
+loyalty_tier
+Silver      12
+Bronze       7
+Gold         4
+Platinum     2
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ DATA CLEANING STEPS APPLIED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ ✔  Removed duplicate rows
+ ✔  Filled missing customer names
+ ✔  Filled missing email addresses
+ ✔  Imputed missing ratings with median
+ ✔  Fixed negative/invalid age values
+ ✔  Capped quantity outliers (99th percentile)
+ ✔  Recalculated total_price post-fix
+ ✔  Parsed and standardized date columns
+ ✔  Normalized text casing across columns
+ ✔  Added derived columns (order_month, quarter, loyalty_tier)

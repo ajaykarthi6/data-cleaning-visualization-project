@@ -1,0 +1,42 @@
+order_id,customer_name,age,email,country,product,category,quantity,unit_price,total_price,order_date,payment_method,rating
+1001,Alice Johnson,28,alice@email.com,USA,Laptop,Electronics,1,999.99,999.99,2024-01-05,Credit Card,4.5
+1002,Bob Smith,35,,UK,Phone,Electronics,2,499.99,999.98,2024-01-07,PayPal,3.8
+1003,Carol White,22,carol@email.com,Canada,Headphones,Electronics,1,79.99,79.99,2024-01-10,Credit Card,5.0
+1004,David Brown,45,david@email.com,USA,Desk Chair,Furniture,1,299.99,299.99,2024-01-12,Debit Card,4.2
+1005,Eve Davis,31,eve@email.com,Australia,Monitor,Electronics,2,349.99,699.98,2024-01-15,Credit Card,
+1006,,29,frank@email.com,Germany,Keyboard,Electronics,1,89.99,89.99,2024-01-18,PayPal,4.0
+1007,Grace Lee,27,grace@email.com,USA,Mouse,Electronics,3,29.99,89.97,2024-01-20,Credit Card,4.7
+1008,Henry Wilson,52,henry@email.com,UK,Sofa,Furniture,1,799.99,799.99,2024-01-22,Bank Transfer,3.5
+1009,Ivy Moore,33,ivy@email.com,Canada,Lamp,Furniture,2,49.99,99.98,2024-01-25,Debit Card,4.1
+1010,Jack Taylor,-5,jack@email.com,USA,Webcam,Electronics,1,59.99,59.99,2024-01-28,Credit Card,4.3
+1011,Karen Anderson,38,karen@email.com,Australia,Tablet,Electronics,1,429.99,429.99,2024-02-01,PayPal,4.8
+1012,Liam Thomas,41,liam@email.com,Germany,Bookshelf,Furniture,1,149.99,149.99,2024-02-03,Credit Card,3.9
+1013,Mia Jackson,26,mia@email.com,USA,USB Hub,Electronics,2,34.99,69.98,2024-02-06,Debit Card,4.6
+1014,Noah White,30,noah@email.com,UK,Coffee Table,Furniture,1,229.99,229.99,2024-02-08,Credit Card,4.0
+1015,Olivia Harris,29,olivia@email.com,Canada,Smartphone,Electronics,1,799.99,799.99,2024-02-10,PayPal,4.9
+1016,Peter Clark,55,peter@email.com,USA,TV,Electronics,1,1299.99,1299.99,2024-02-12,Bank Transfer,4.4
+1017,Quinn Lewis,23,quinn@email.com,Australia,Charger,Electronics,3,19.99,59.97,2024-02-15,Credit Card,3.7
+1018,Rachel Walker,37,rachel@email.com,Germany,Wardrobe,Furniture,1,599.99,599.99,2024-02-18,Bank Transfer,4.2
+1019,Sam Hall,44,sam@email.com,USA,Speaker,Electronics,2,149.99,299.98,2024-02-20,Credit Card,4.5
+1020,Tina Allen,32,tina@email.com,UK,Printer,Electronics,1,189.99,189.99,2024-02-22,Debit Card,3.6
+1021,Uma Young,28,uma@email.com,Canada,Laptop,Electronics,1,999.99,999.99,2024-02-25,Credit Card,4.7
+1022,Victor King,60,victor@email.com,USA,Desk,Furniture,1,349.99,349.99,2024-02-28,Bank Transfer,4.1
+1023,Wendy Scott,25,wendy@email.com,Australia,Phone,Electronics,1,499.99,499.99,2024-03-02,PayPal,4.3
+1024,Xander Green,34,xander@email.com,Germany,Monitor,Electronics,999,349.99,349990.00,2024-03-05,Credit Card,4.0
+1025,Yara Baker,29,yara@email.com,USA,Headphones,Electronics,1,79.99,79.99,2024-03-08,Debit Card,4.8
+1026,Zoe Adams,31,zoe@email.com,UK,Tablet,Electronics,2,429.99,859.98,2024-03-10,Credit Card,4.5
+1027,Aaron Nelson,43,aaron@email.com,Canada,Sofa,Furniture,1,799.99,799.99,2024-03-12,Bank Transfer,3.8
+1028,Bella Carter,27,bella@email.com,USA,Keyboard,Electronics,2,89.99,179.98,2024-03-15,Credit Card,4.6
+1029,Carlos Mitchell,36,carlos@email.com,Australia,Lamp,Furniture,3,49.99,149.97,2024-03-18,Debit Card,4.2
+1030,Diana Perez,33,diana@email.com,Germany,Mouse,Electronics,1,29.99,29.99,2024-03-20,PayPal,4.9
+1001,Alice Johnson,28,alice@email.com,USA,Laptop,Electronics,1,999.99,999.99,2024-01-05,Credit Card,4.5
+1031,Ethan Roberts,50,ethan@email.com,USA,TV,Electronics,1,1299.99,1299.99,2024-03-22,Bank Transfer,4.3
+1032,Fiona Turner,22,fiona@email.com,UK,USB Hub,Electronics,3,34.99,104.97,2024-03-25,Credit Card,4.1
+1033,George Phillips,39,george@email.com,Canada,Speaker,Electronics,1,149.99,149.99,2024-03-28,PayPal,4.7
+1034,Hannah Campbell,45,hannah@email.com,USA,Desk Chair,Furniture,2,299.99,599.98,2024-04-01,Credit Card,4.4
+1035,Ian Parker,28,ian@email.com,Australia,Webcam,Electronics,1,59.99,59.99,2024-04-03,Debit Card,
+1036,Julia Evans,35,julia@email.com,Germany,Bookshelf,Furniture,1,149.99,149.99,2024-04-05,Credit Card,3.9
+1037,Kyle Edwards,31,kyle@email.com,USA,Charger,Electronics,4,19.99,79.96,2024-04-08,Debit Card,4.0
+1038,Laura Collins,27,laura@email.com,UK,Wardrobe,Furniture,1,599.99,599.99,2024-04-10,Bank Transfer,4.3
+1039,Mike Stewart,48,,Canada,Printer,Electronics,1,189.99,189.99,2024-04-12,Credit Card,3.7
+1040,Nina Sanchez,30,nina@email.com,USA,Coffee Table,Furniture,1,229.99,229.99,2024-04-15,PayPal,4.5

@@ -1,0 +1,26 @@
+customer_id,name,age,gender,city,country,email,phone,signup_date,loyalty_points,annual_spend,years_as_customer,loyalty_tier
+C001,Alice Johnson,28.0,Female,New York,USA,alice@email.com,+1-555-0101,2022-03-15,1500,2500.0,2,Silver
+C002,Bob Smith,35.0,Male,London,UK,no-email@unknown.com,+44-20-5550102,2021-07-22,800,1200.0,3,Silver
+C003,Carol White,22.0,Female,Toronto,Canada,carol@email.com,+1-416-5550103,2023-01-10,200,450.0,1,Bronze
+C004,David Brown,45.0,Male,New York,USA,david@email.com,+1-555-0104,2020-11-05,3200,5800.0,4,Gold
+C005,Eve Davis,31.0,Female,Sydney,Australia,eve@email.com,+61-2-5550105,2022-08-18,950,1800.0,2,Silver
+C006,Frank Miller,29.0,Male,Berlin,Germany,frank@email.com,+49-30-5550106,2023-04-25,350,620.0,1,Bronze
+C007,Grace Lee,27.0,Female,New York,USA,grace@email.com,+1-555-0107,2022-12-01,1100,2100.0,2,Silver
+C008,Henry Wilson,52.0,Male,London,UK,henry@email.com,+44-20-5550108,2019-06-14,4500,8200.0,5,Gold
+C009,Ivy Moore,33.0,Female,Toronto,Canada,ivy@email.com,+1-416-5550109,2021-09-30,700,1350.0,3,Silver
+C010,Jack Taylor,31.5,Male,New York,USA,jack@email.com,+1-555-0110,2023-02-20,180,380.0,1,Bronze
+C011,Karen Anderson,38.0,Female,Sydney,Australia,karen@email.com,+61-2-5550111,2021-03-08,2100,3900.0,3,Gold
+C012,Liam Thomas,41.0,Male,Berlin,Germany,liam@email.com,+49-30-5550112,2020-07-19,1600,2800.0,4,Silver
+C013,Mia Jackson,26.0,Female,New York,USA,mia@email.com,+1-555-0113,2023-05-14,420,780.0,1,Bronze
+C014,Noah White,30.0,Male,London,UK,noah@email.com,+44-20-5550114,2022-10-03,890,1650.0,2,Silver
+C015,Olivia Harris,29.0,Female,Toronto,Canada,olivia@email.com,N/A,2022-06-27,1300,2400.0,2,Silver
+C016,Peter Clark,55.0,Male,New York,USA,peter@email.com,+1-555-0116,2018-12-11,6000,11500.0,6,Platinum
+C017,Quinn Lewis,23.0,Female,Sydney,Australia,quinn@email.com,+61-2-5550117,2023-07-02,150,290.0,1,Bronze
+C018,Rachel Walker,37.0,Female,Berlin,Germany,rachel@email.com,+49-30-5550118,2021-01-16,1900,3400.0,3,Silver
+C019,Sam Hall,44.0,Male,New York,USA,sam@email.com,+1-555-0119,2020-04-29,2700,4900.0,4,Gold
+C020,Tina Allen,32.0,Female,London,UK,tina@email.com,+44-20-5550120,2022-09-08,760,1420.0,2,Silver
+C021,Uma Young,28.0,Female,Toronto,Canada,uma@email.com,+1-416-5550121,2023-03-19,310,570.0,1,Bronze
+C022,Victor King,60.0,Male,New York,USA,victor@email.com,+1-555-0122,2017-08-23,7200,14000.0,7,Platinum
+C023,Wendy Scott,25.0,Female,Sydney,Australia,wendy@email.com,+61-2-5550123,2023-06-11,230,430.0,1,Bronze
+C024,Xander Green,34.0,Male,Berlin,Germany,xander@email.com,+49-30-5550124,2021-11-07,1200,2200.0,3,Silver
+C025,Yara Baker,29.0,Female,New York,USA,yara@email.com,+1-555-0125,2022-07-14,640,1180.0,2,Silver
